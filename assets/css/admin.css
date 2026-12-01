@@ -1,0 +1,127 @@
+/**
+ * Malvyn Sell AI Videos — admin styles.
+ */
+
+.msav-settings .msav-balance-panel,
+.msav-setup .msav-status-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #3858e9;
+	padding: 12px 16px;
+	margin: 16px 0 8px;
+	max-width: 860px;
+}
+
+.msav-setup .msav-status-panel.msav-open {
+	border-left-color: #008a20;
+}
+
+.msav-setup .msav-status-panel.msav-paused {
+	border-left-color: #d63638;
+}
+
+.msav-settings .msav-balance-panel p,
+.msav-setup .msav-status-panel p {
+	margin: 6px 0;
+}
+
+.msav-settings .msav-rates,
+.msav-setup .msav-intro {
+	color: #646970;
+	max-width: 860px;
+}
+
+.msav-settings #msav-test-result,
+.msav-settings #msav-stripe-test-result {
+	margin-left: 10px;
+	font-weight: 600;
+}
+
+.msav-settings .msav-test-ok,
+.msav-setup .msav-test-ok {
+	color: #008a20;
+}
+
+.msav-settings .msav-test-error,
+.msav-setup .msav-test-error {
+	color: #b32d2e;
+}
+
+.msav-settings .msav-radio {
+	display: inline-block;
+	margin-bottom: 2px;
+}
+
+.msav-settings .msav-key-label {
+	display: inline-block;
+	margin-bottom: 8px;
+	font-weight: 600;
+}
+
+.msav-settings .msav-privacy-note {
+	max-width: 860px;
+	color: #646970;
+	margin-top: 20px;
+}
+
+.msav-settings .msav-note,
+.msav-setup .msav-note {
+	background: #fcf9e8;
+	border: 1px solid #dba617;
+	border-radius: 4px;
+	padding: 8px 12px;
+	max-width: 860px;
+}
+
+/* Pricing / margin table. */
+.msav-margin-table {
+	max-width: 860px;
+	margin: 12px 0 20px;
+}
+
+.msav-margin-table tr.msav-below-cost td {
+	background: #fcf0f1;
+}
+
+.msav-below-cost-note {
+	color: #b32d2e;
+}
+
+/* Setup checklist. */
+.msav-checklist {
+	list-style: none;
+	margin: 20px 0;
+	padding: 0;
+	max-width: 860px;
+	counter-reset: msav-step;
+}
+
+.msav-checklist > li {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #dcdcde;
+	padding: 14px 18px;
+	margin-bottom: 12px;
+}
+
+.msav-checklist > li.done {
+	border-left-color: #008a20;
+}
+
+.msav-checklist > li h2 {
+	margin: 0 0 6px;
+	font-size: 15px;
+}
+
+.msav-checklist > li p {
+	margin: 6px 0;
+}
+
+/* Sales list. */
+.msav-sales-page .msav-job-error {
+	color: #b32d2e;
+}
+
+.msav-sales-page .msav-refund-due {
+	color: #b32d2e;
+}
